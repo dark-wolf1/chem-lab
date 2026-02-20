@@ -1,0 +1,29 @@
+{
+  "elements": [
+    { "id": "H", "name": "Hydrogen", "symbol": "H", "img": "chemlab/hydrogen.jpg" },
+    { "id": "O", "name": "Oxygen", "symbol": "O", "img": "chemlab/oxygen.png"},
+    { "id": "Na", "name": "Sodium", "symbol": "Na", "img": "https://img.icons8.com/color/96/sodium.png" },
+    { "id": "Cl", "name": "Chlorine", "symbol": "Cl", "img": "https://img.icons8.com/color/96/chlorine.png" },
+    { "id": "C", "name": "Carbon", "symbol": "C", "img": "https://img.icons8.com/color/96/carbon.png" }
+  ],
+  "reactions": {
+    "H-O": {
+      "name": "Water Formation",
+      "formula": "2H₂ + O₂ → 2H₂O",
+      "info": "Hydrogen and oxygen react to form water. This is an exothermic synthesis reaction.",
+      "fact": "Water is the universal solvent."
+    },
+    "Cl-Na": {
+      "name": "Table Salt Synthesis",
+      "formula": "2Na + Cl₂ → 2NaCl",
+      "info": "Highly reactive Sodium and toxic Chlorine gas combine to form edible salt.",
+      "fact": "This is an ionic bond where Sodium gives an electron to Chlorine."
+    },
+    "C-O": {
+      "name": "Carbon Dioxide",
+      "formula": "C + O₂ → CO₂",
+      "info": "The combustion of carbon in oxygen produces carbon dioxide gas.",
+      "fact": "CO₂ is essential for photosynthesis in plants."
+    }
+  }
+}

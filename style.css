@@ -1,0 +1,80 @@
+:root {
+    --bg: #f0f4f8;
+    --card: #ffffff;
+    --primary: #2563eb;
+    --dark: #1e293b;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    margin: 0;
+    color: var(--dark);
+}
+
+.view { padding: 2rem; transition: opacity 0.3s ease; }
+.hidden { display: none; }
+
+header { text-align: center; margin-bottom: 3rem; }
+header h1 span { color: var(--primary); }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.element-card {
+    background: var(--card);
+    padding: 1.5rem;
+    border-radius: 1rem;
+    text-align: center;
+    cursor: pointer;
+    border: 3px solid transparent;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    transition: all 0.2s ease;
+}
+
+.element-card:hover { transform: translateY(-5px); }
+.element-card.selected { border-color: var(--primary); background: #eff6ff; }
+
+.dock { text-align: center; margin-top: 3rem; }
+#combine-btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 1rem 3rem;
+    border-radius: 2rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.3);
+}
+
+#combine-btn:disabled { background: #94a3b8; cursor: not-allowed; box-shadow: none; }
+
+/* Result Page Styling */
+.result-card {
+    max-width: 700px;
+    margin: 2rem auto;
+    background: var(--card);
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+}
+
+.formula-display {
+    background: var(--dark);
+    color: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    font-size: 2.5rem;
+    text-align: center;
+    margin: 1.5rem 0;
+    letter-spacing: 2px;
+}
+
+.back-btn { background: none; border: 1px solid #cbd5e1; padding: 0.5rem 1rem; border-radius: 0.5rem; cursor: pointer; }
+.fun-fact { background: #fef3c7; padding: 1rem; border-left: 4px solid #f59e0b; margin-top: 2rem; }
